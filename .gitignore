@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+orders.csv
+cleaned_orders.csv
+delivered_orders.csv
+refund_transactions.csv
+cancelled_orders.csv
+customers.csv
+riders.csv
+experiment_assignment.csv
+analysis_results.zip

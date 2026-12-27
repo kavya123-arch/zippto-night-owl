@@ -1,0 +1,183 @@
+[
+    {
+        "question": "Q1",
+        "result": [
+            {
+                "total_delivered_orders": 316981
+            }
+        ]
+    },
+    {
+        "question": "Q2",
+        "result": [
+            {
+                "city": "Bengaluru",
+                "net_gmv": 32123771.74,
+                "city_rank": 1
+            },
+            {
+                "city": "Mumbai",
+                "net_gmv": 29164027.49,
+                "city_rank": 2
+            },
+            {
+                "city": "Gurugram",
+                "net_gmv": 17017372.66,
+                "city_rank": 3
+            },
+            {
+                "city": "Hyderabad",
+                "net_gmv": 16815852.52,
+                "city_rank": 4
+            }
+        ]
+    },
+    {
+        "question": "Q3",
+        "result": [
+            {
+                "night_orders": 29343,
+                "total_orders": 173726,
+                "night_order_share_percent": 16.89
+            }
+        ]
+    },
+    {
+        "question": "Q4",
+        "result": [
+            {
+                "period": "Day",
+                "order_count": 144383,
+                "average_order_value": 575.3
+            },
+            {
+                "period": "Night",
+                "order_count": 29343,
+                "average_order_value": 475.08
+            }
+        ]
+    },
+    {
+        "question": "Q5",
+        "result": [
+            {
+                "period": "Day",
+                "total_orders": 144383,
+                "on_time_orders": 96136.0,
+                "on_time_percent": 66.58
+            },
+            {
+                "period": "Night",
+                "total_orders": 29343,
+                "on_time_orders": 23566.0,
+                "on_time_percent": 80.31
+            }
+        ]
+    },
+    {
+        "question": "Q6",
+        "result": [
+            {
+                "period": "Day",
+                "order_count": 144383,
+                "variable_contribution": 14030313.76,
+                "allocated_store_cost": 0.0,
+                "contribution_margin_per_order": 97.17
+            },
+            {
+                "period": "Night",
+                "order_count": 29343,
+                "variable_contribution": 1429286.57,
+                "allocated_store_cost": 2097600.0,
+                "contribution_margin_per_order": -22.78
+            }
+        ]
+    },
+    {
+        "question": "Q7",
+        "result": [
+            {
+                "city": "Hyderabad",
+                "night_orders": 5061,
+                "contribution_margin_per_night_order": -53.96
+            },
+            {
+                "city": "Gurugram",
+                "night_orders": 5239,
+                "contribution_margin_per_night_order": -52.41
+            },
+            {
+                "city": "Mumbai",
+                "night_orders": 8973,
+                "contribution_margin_per_night_order": -10.43
+            },
+            {
+                "city": "Bengaluru",
+                "night_orders": 10070,
+                "contribution_margin_per_night_order": -2.68
+            }
+        ]
+    },
+    {
+        "question": "Q8",
+        "result": [
+            {
+                "customers_with_night_orders": 8968,
+                "repeat_night_customers": 7687,
+                "night_repeat_rate_percent": 85.72
+            }
+        ]
+    },
+    {
+        "question": "Q9",
+        "result": [
+            {
+                "period": "Day",
+                "delivered_gmv": 83063651.18,
+                "refunded_gmv": 1503782.75,
+                "refund_rate_percent": 1.81
+            },
+            {
+                "period": "Night",
+                "delivered_gmv": 13940154.26,
+                "refunded_gmv": 378998.28,
+                "refund_rate_percent": 2.72
+            }
+        ]
+    },
+    {
+        "question": "Q10",
+        "result": [
+            {
+                "duplicate_order_rows_removed": 3685
+            }
+        ]
+    },
+    {
+        "question": "Q11",
+        "result": [
+            {
+                "raw_utc_timestamp_rows": 102224
+            }
+        ]
+    },
+    {
+        "question": "Q12",
+        "result": [
+            {
+                "experiment_group": "control",
+                "assigned_users": 20902,
+                "night_orders": 13589.0,
+                "night_orders_per_user": 0.6501,
+                "free_delivery_lift_percent": 14.85
+            },
+            {
+                "experiment_group": "free_delivery",
+                "assigned_users": 21098,
+                "night_orders": 15754.0,
+                "night_orders_per_user": 0.7467,
+                "free_delivery_lift_percent": 14.85
+            }
+        ]
+    }
+]
