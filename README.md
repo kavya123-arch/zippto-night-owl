@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Zippto Night Owl dataset (v1.1)
 
 India AI Open, Round 2, Data Analyst (Build).
@@ -9,3 +10,7 @@ India AI Open, Round 2, Data Analyst (Build).
 - `questions.md`: the 12 business questions and the definitions to use.
 
 v1.1 adds `questions.md` and this README. The data files are unchanged from v1.
+=======
+# zippto-night-owl
+AI-powered late-night order profitability analysis and business intelligence dashboard.
+>>>>>>> c07caccdd375a3c24808356dce052a176508debc
